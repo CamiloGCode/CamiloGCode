@@ -37,11 +37,7 @@ Também possuo experiência com **suporte técnico, infraestrutura de TI e atend
 
 <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
 
-<img align="left" alt="C++" title="C++" width="30px" style="padding-right: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
-
 <img align="left" alt="Laravel" title="Laravel" width="30px" style="padding-right: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" />
-
-<img align="left" alt="Inertia.js" title="Inertia.js" width="30px" style="padding-right: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inertiajs/inertiajs-original.svg" />
 
 <img align="left" alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
 
@@ -73,8 +69,8 @@ Também possuo experiência com **suporte técnico, infraestrutura de TI e atend
 
 * Arquitetura e Padrões de Software
 * Desenvolvimento Full Stack
-* Laravel, React e TypeScript
-* Banco de dados e consultas SQL
+* React e TypeScript
+* Banco de dados e consultas SQL 
 * Boas práticas de programação e organização de projetos
 
 ## 📌 Projeto em destaque
