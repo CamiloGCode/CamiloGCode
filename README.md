@@ -81,7 +81,7 @@ Aplicação desenvolvida para fins acadêmicos e de aprendizado, com foco em org
 
 **Tecnologias:** Laravel 11 · Inertia.js · React · TypeScript · PostgreSQL
 
-🔗 [Acessar meus repositórios](https://github.com/CamiloGTech?tab=repositories)
+🔗 [Acessar meus repositórios](https://github.com/CamiloGCode?tab=repositories)
 
 ## 📊 Estatísticas
 
