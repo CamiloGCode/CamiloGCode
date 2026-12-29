@@ -6,7 +6,7 @@
 
 ## 👋 Sobre mim
 
-Me chamo **Gabriel Camilo Moreira Silva**, tenho 23 anos e sou natural de Minas Gerais. Sou formado em **Técnico de Informática** e atualmente curso o **6º período de Engenharia de Software** pelo Centro Universitário Católica do Leste de Minas Gerais (Unileste).
+Me chamo **Gabriel Camilo Moreira Silva**, tenho 23 anos e sou natural de Minas Gerais. Sou formado em **Técnico de Informática** e atualmente curso o **7º período de Engenharia de Software** pelo Centro Universitário Católica do Leste de Minas Gerais (Unileste).
 
 Sou apaixonado por tecnologia e estou constantemente aprimorando meus conhecimentos em desenvolvimento de software, buscando transformar conceitos teóricos em soluções práticas. Atualmente, tenho como foco o desenvolvimento **Web Full Stack**, com interesse em arquitetura de software, boas práticas de programação e construção de aplicações completas.
 
